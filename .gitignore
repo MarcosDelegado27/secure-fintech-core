@@ -1,0 +1,9 @@
+.env
+config.ini
+venv/
+node_modules/
+__py__cache/
+*.key
+*.pem
+.vscode/
+.idea/
